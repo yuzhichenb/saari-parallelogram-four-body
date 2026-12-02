@@ -1,0 +1,68 @@
+\providecommand{\bysame}{\leavevmode\hbox to3em{\hrulefill}\thinspace}
+\providecommand{\MR}{\relax\ifhmode\unskip\space\fi MR }
+% \MRhref is called by the amsart/book/proc definition of \MR.
+\providecommand{\MRhref}[2]{%
+  \href{http://www.ams.org/mathscinet-getitem?mr=#1}{#2}
+}
+\providecommand{\href}[2]{#2}
+\begin{thebibliography}{10}
+
+\bibitem{chen}
+Kuo-Chang Chen,
+  \emph{{\href{https://doi.org/10.1007/s002050100146}{Action-minimizing orbits
+  in the parallelogram four-body problem with equal masses}}}, Arch. Ration.
+  Mech. Anal. \textbf{158} (2001), 293--318.
+
+\bibitem{diacu}
+Florin Diacu, Ernesto P{\'e}rez-Chavela, and Manuele Santoprete,
+  \emph{{\href{https://doi.org/10.1090/S0002-9947-04-03606-2}{Saari's
+  conjecture for the collinear {$n$}-body problem}}}, Trans. Amer. Math. Soc.
+  \textbf{357} (2005), 4215--4223.
+
+\bibitem{fujiwara}
+Toshiaki Fujiwara, Hiroshi Fukuda, Hiroshi Ozaki, and Tetsuya Taniguchi,
+  \emph{{\href{https://doi.org/10.1088/1751-8113/48/26/265205}{Saari's
+  homographic conjecture for general masses in planar three-body problem under
+  {Newton} potential and a strong force potential}}}, J. Phys. A \textbf{48}
+  (2015), 265205.
+
+\bibitem{jackman}
+Connor Jackman and Josu{\'e} Mel{\'e}ndez,
+  \emph{{\href{https://doi.org/10.1016/j.geomphys.2017.09.006}{Hyperbolic
+  shirts fit a 4-body problem}}}, J. Geom. Phys. \textbf{123} (2018), 173--183.
+
+\bibitem{mccord}
+Christopher McCord,
+  \emph{{\href{https://doi.org/10.1023/B:CELE.0000034500.64355.f9}{Saari's
+  conjecture for the planar three-body problem with equal masses}}}, Celestial
+  Mech. Dynam. Astronom. \textbf{89} (2004), 99--118.
+
+\bibitem{billiard}
+Josu{\'e} Mel{\'e}ndez and Martha Alvarez-Ram{\'i}rez,
+  \emph{{\href{https://doi.org/10.1016/j.cnsns.2026.110762}{Geodesic billiard
+  dynamics in the parallelogram four-body problem}}}, Commun. Nonlinear Sci.
+  Numer. Simul. \textbf{163} (2026), 110762.
+
+\bibitem{moeckel}
+Richard Moeckel, \emph{{\href{https://doi.org/10.3934/dcdss.2008.1.631}{A proof
+  of {Saari}'s conjecture for the three-body problem in {$\mathbb R^d$}}}},
+  Discrete Contin. Dyn. Syst. Ser. S \textbf{1} (2008), 631--646.
+
+\bibitem{roberts}
+Gareth~E. Roberts,
+  \emph{{\href{https://doi.org/10.1090/S0002-9947-05-03697-4}{Some
+  counterexamples to a generalized {Saari}'s conjecture}}}, Trans. Amer. Math.
+  Soc. \textbf{358} (2006), 251--265.
+
+\bibitem{saari}
+Donald~G. Saari, \emph{{\href{https://doi.org/10.1007/978-94-010-3323-7_7}{On
+  bounded solutions of the {$n$}-body problem}}}, Periodic Orbits, Stability
+  and Resonances (G.~E.~O. Giacaglia, ed.), D. Reidel, Dordrecht, 1970,
+  pp.~76--81.
+
+\bibitem{zhou}
+Qinglong Zhou, \emph{Equilibrium finiteness and {Saari}'s conjecture for the
+  planar circular restricted {$N$}-body problem}, 2026, Preprint,
+  \href{https://arxiv.org/abs/2611.33570}{arXiv:2611.33570}.
+
+\end{thebibliography}

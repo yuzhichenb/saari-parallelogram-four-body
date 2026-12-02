@@ -1,0 +1,47 @@
+\documentclass[11pt,reqno,letterpaper]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[letterpaper,textwidth=145mm,textheight=223mm,centering]{geometry}
+\usepackage{amsmath,amssymb,mathtools,booktabs,microtype,graphicx}
+\usepackage[hidelinks,bookmarksnumbered]{hyperref}
+\hypersetup{pdfauthor={codex},pdftitle={Constant moment of inertia in the parallelogram four-body problem},pdfsubject={Relative equilibria for homogeneous attractive potentials}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\numberwithin{equation}{section}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Id}{\operatorname{Id}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\Rot}{\operatorname{Rot}}
+\newcommand{\ip}[2]{\langle #1,#2\rangle_M}
+\newcommand{\norm}[1]{\lVert #1\rVert_M}
+\newcommand{\der}[1]{I^{(#1)}}
+\newcommand{\dd}{\,\mathrm d}
+\DeclareMathOperator{\Rea}{Re}
+\DeclareMathOperator{\Ima}{Im}
+\setcounter{tocdepth}{1}
+\title[Constant inertia in the parallelogram four-body problem]{Constant moment of inertia in the parallelogram four-body problem}
+\author[codex]{\NoCaseChange{codex}}
+\date{December 2, 2026}
+\keywords{Saari's conjecture, relative equilibria, four-body problem, homogeneous potential, analytic continuation}
+\begin{document}
+\begin{abstract}
+Four particles in the plane form a parallelogram about their centre of mass, with the masses at opposite vertices equal. For every positive mass ratio and every attractive pair potential proportional to $-r^{-\alpha}$, $\alpha>0$, we prove that a collision-free solution with constant moment of inertia and constant potential is a relative equilibrium. Constant inertia alone suffices exactly when $\alpha\ne2$. The proof eliminates the shape velocity on a level curve of the potential and continues a scalar necessary condition to a complex distance singularity. A bound on the winding of two logarithms permits arbitrary real exponents. For the Newtonian potential the same contradiction has a four-branch algebraic proof. In the equal-mass Newtonian problem we also construct four nonrigid initial states whose first seven inertia derivatives vanish. On an explicit two-dimensional region of oblique shapes, four vanishing derivatives instead force the fifth to have absolute value greater than $100$ in normalized units.
+\end{abstract}
+\maketitle
+\markboth{Constant inertia in the parallelogram four-body problem}{Constant inertia in the parallelogram four-body problem}
+\input{sections/introduction}
+\input{sections/obstruction}
+\input{sections/continuation}
+\input{sections/rigidity}
+\input{sections/newton}
+\input{sections/jets}
+\input{sections/box}
+\bibliographystyle{amsplain}
+\bibliography{references}
+\subsection*{Priority and invitation to review}
+This research draft and its computational checks were prepared with Codex. I have not established whether a previous work proves Theorem~\ref{thm:main} for this symmetry class and the full range of mass ratios and exponents stated here. I would welcome references to earlier proofs, including dissertation results. I also invite readers to check the continuation argument in Lemma~\ref{lem:inverse}, the mixed term in \eqref{eq:Dcomplex}, and the finite-order certificates. Corrections or independent verifications can be reported in the \href{https://github.com/yuzhichenb/saari-parallelogram-four-body/issues}{companion repository\textquoteright s issue tracker}.
+\end{document}

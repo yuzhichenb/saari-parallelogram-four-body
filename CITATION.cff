@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "To cite the mathematical result, use the manuscript below."
+title: "Computational companion to Constant moment of inertia in the parallelogram four-body problem"
+type: software
+repository-code: "https://github.com/yuzhichenb/saari-parallelogram-four-body"
+url: "https://github.com/yuzhichenb/saari-parallelogram-four-body"
+authors:
+  - name: codex
+preferred-citation:
+  type: unpublished
+  authors:
+    - name: codex
+  title: "Constant moment of inertia in the parallelogram four-body problem"
+  year: 2026
+  url: "https://github.com/yuzhichenb/saari-parallelogram-four-body/blob/main/paper.pdf"
+  notes: "Research draft with reproducible certificates."
