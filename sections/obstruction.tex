@@ -1,0 +1,59 @@
+\section{A condition on the mutual distances}\label{sec:obstruction}
+
+Write $Q=(u,v)$, $P=\dot Q$, and let $J$ rotate each planar component by $\pi/2$. An unsubscripted dot denotes the Euclidean product in the physical plane. On pairs we use $\ip{X}{Y}=X_1\cdot Y_1+\mu X_2\cdot Y_2$ and $M=\mathrm{diag}(1,\mu)$. Set
+\[
+ a=|u|,\quad b=|v|,\quad c=|u-v|,\quad d=|u+v|,\qquad R^2=a^2+\mu b^2.
+\]
+The six mutual distances are $2a,2b,c,c,d,d$. The reduced kinetic energy is $T=\norm{P}^2$, since each independent velocity occurs twice. Thus $I=2R^2$, the total energy is $H=T-U$, and
+\begin{equation}\label{eq:potential}
+ U=Aa^{-\alpha}+Bb^{-\alpha}+C(c^{-\alpha}+d^{-\alpha}),\qquad
+ A=2^{-\alpha},\quad B=\mu^2 2^{-\alpha},\quad C=2\mu .
+\end{equation}
+For $g=\operatorname{grad}_M U$ the equations read $\ddot Q=g/2$. Euler's identity $\ip{Q}{g}=-\alpha U$ gives
+\begin{equation}\label{eq:lj}
+ I''=4T-2\alpha U=4H+2(2-\alpha)U .
+\end{equation}
+In particular, if $I$ is constant and $\alpha\ne2$, then $U$ is constant as well. Length scaling by $l>0$ and time scaling by $l^{(\alpha+2)/2}$ preserve the equations. We may take $R=1$ on a constant-inertia orbit. In the rest of the proof put $F=U$, $f=\alpha F$ and $\Omega=\ip{JQ}{P}$. On an orbit with $I,U$ constant, $T=f/2$ and the angular momentum $2\Omega$ is conserved.
+
+\begin{lemma}\label{lem:necessary}
+Let $N=g+fQ$, $D=\ip{N}{N}$, $E=\mathrm d^2 U[JN,JN]$ and $h^2=f/2-\Omega^2$. Every orbit with $I=2$ and $U=F$ constant satisfies
+\begin{equation}\label{eq:K}
+ K=\left[\tfrac12 D^2+h^2(fD+E)\right]^2-4\Omega^2 h^2D^3=0 .
+\end{equation}
+\end{lemma}
+\begin{proof}
+Homogeneity and rotation invariance give $\ip{N}{Q}=\ip{N}{JQ}=0$. At a real point with $D>0$, the four vectors $Q,JQ,N/\sqrt D,JN/\sqrt D$ form an orthonormal basis for the mass metric. From $I'=U'=0$ we have $\ip{Q}{P}=\ip{N}{P}=0$. The angular momentum and the speed now determine
+\begin{equation}\label{eq:velocity}
+ P=\Omega JQ+h\,JN/\sqrt D,\qquad h^2=f/2-\Omega^2 .
+\end{equation}
+Only the square of $h$ is needed on the entire interval. To compute $U''$, let $\mathcal H$ denote $\mathrm d^2U$. Differentiate the identity $g(\Rot(\theta)Q)=\Rot(\theta)g(Q)$ at zero. This gives $\mathrm dg[JQ]=Jg$, hence
+\[
+ \mathcal H[JQ,JQ]=-f,\quad \mathcal H[JQ,JN]=D,\quad \norm{g}^2=D+f^2 .
+\]
+Substitution in $U''=\mathcal H[P,P]+\norm{g}^2/2=0$ yields
+\begin{equation}\label{eq:unsquared}
+ 0=D/2+h^2(f+E/D)+2\Omega h\sqrt D .
+\end{equation}
+Multiplying by $D$ and squaring gives \eqref{eq:K}. If $D=0$ at a real point then $N=0$ and $E=0$, so \eqref{eq:K} holds there too.
+\end{proof}
+
+We next express $K$ using squared distances and their inverse powers. Regard $Q$ as the matrix with rows $u,v$, and let $S=a^2+b^2=1+(1-\mu)b^2$. Its Gram matrix is
+\[
+ G=QQ^{\mathsf T}=
+ \begin{pmatrix}1-\mu b^2&(S-c^2)/2\\(S-c^2)/2&b^2\end{pmatrix}.
+\]
+Let $r_j$ run through $(1,0),(0,1),(1,-1),(1,1)$. The corresponding lengths are $\ell_j=a,b,c,d$, the weights are $w_j=A,B,C,C$, and $z_j=(\ell_j^2)^{-\alpha/2}$. Direct differentiation of \eqref{eq:potential} gives
+\begin{align}
+ L&=-\alpha M^{-1}\sum_j w_j z_j\,r_j^{\mathsf T}r_j/\ell_j^2,\qquad
+ V=L+f\Id,\qquad g=LQ,\quad N=VQ,\notag\\
+ D&=\tr(MVGV^{\mathsf T}). \label{eq:gram}
+\end{align}
+With $n_j=r_jV$ and $[p,q]=pGq^{\mathsf T}$, the second derivative is
+\begin{equation}\label{eq:hessian}
+ E=\alpha\sum_j w_j z_j
+ \left((\alpha+1)\frac{[n_j,n_j]}{\ell_j^2}
+             -(\alpha+2)\frac{[r_j,n_j]^2}{\ell_j^4}\right).
+\end{equation}
+Indeed, the Hessian of $|y|^{-\alpha}$ on a vector $w$ is
+$\alpha |y|^{-\alpha}\bigl((\alpha+2)(y\cdot w)^2/|y|^4-|w|^2/|y|^2\bigr)$.
+Taking $w=J(n_jQ)$ and using $(y\cdot Jz)^2=|y|^2|z|^2-(y\cdot z)^2$ gives \eqref{eq:hessian}. These formulae involve no division by the oriented area or by $D$. On a complex branch, all contractions in \eqref{eq:gram}--\eqref{eq:hessian} are bilinear. In particular, $D$ there can be complex.

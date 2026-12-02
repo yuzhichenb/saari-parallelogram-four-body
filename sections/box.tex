@@ -1,0 +1,56 @@
+\section{A fifth-order exclusion region}\label{sec:oblique}
+
+For an equal-mass Newtonian shape in the original frame, let
+$u=(a,0)$ and $v=b(\cos\phi,\sin\phi)$. Use
+$\sigma=\tan(\tfrac12\arctan(b/a))$ and $\eta=\tan(\phi/2)$.
+These parameters are positive on the region considered below.
+
+\begin{proposition}\label{prop:box}
+Let $I(0)=2$ and let the initial shape lie in the closed rectangle
+\begin{equation}\label{eq:box}
+ 19/200\le\sigma\le21/200,\qquad 9/20\le\eta\le3/5 .
+\end{equation}
+At every such shape there are two velocities, up to time reversal, for which the first four derivatives of $I$ vanish. Both satisfy $|\der{5}(0)|>100$.
+\end{proposition}
+The value $100$ uses the specified mass, time and length units. Region~\eqref{eq:box} has nonempty interior. Its diagonal angle ranges from $2\arctan(9/20)$ to $2\arctan(3/5)$, approximately $48.46$ to $61.93$ degrees.
+
+\begin{proof}
+At a single Newtonian time, vanishing of the first four derivatives gives $I'=I''=U'=U''=0$ by \eqref{eq:lj}. With $F=U(0)$, the unsquared identity \eqref{eq:unsquared} therefore applies. At $D>0$ it forces $h\ne0$. Writing $p=\Omega\sqrt D/h$ and using $\Omega^2+h^2=F/2$ reduces that identity to
+\[
+ (p+F)^2=\Delta,\qquad \Delta=-D-FE/D.
+\]
+Conversely, when $\Delta>0$, substitution in the unsquared equations gives all four velocities:
+\begin{equation}\label{eq:branchvelocity}
+ \xi=\pm\sqrt{\Delta},\qquad v_0=J(g+\xi Q),\qquad
+ P=\lambda v_0,\qquad \lambda^2=\frac{F}{2[D+(\xi-F)^2]} .
+\end{equation}
+For $\lambda>0$ the two choices of $\xi$ are distinct modulo reversal, since $JQ$ and $JN$ are independent and the coefficient of $JN$ fixes the overall sign. The other sign of $\lambda$ reverses time.
+
+The Newtonian equation gives $\ddot Q=g/2$ and $Q^{(3)}=(\mathrm dg)P/2$. Differentiating $U$ three times yields
+\begin{equation}\label{eq:fifth}
+ \der{5}=2U'''=2\lambda
+ \left(\lambda^2\mathrm d^3U[v_0,v_0,v_0]+2\mathcal H[v_0,g]\right).
+\end{equation}
+For example, the cubic directional derivative of $|y|^{-1}$ on $w$ is $9(y\cdot w)|w|^2/|y|^5-15(y\cdot w)^3/|y|^7$. This gives a direct pairwise evaluation in \eqref{eq:fifth}. The coordinates of $u,v$ are rational functions of $\sigma,\eta$, and computing the lengths and \eqref{eq:branchvelocity} requires only positive square roots in addition to rational arithmetic.
+
+We evaluated these expressions by interval arithmetic on the lattice $2^{-224}\mathbb Z$, rounding each lower endpoint down and each upper endpoint up. Starting with \eqref{eq:box}, accept a closed rectangle if $D>0$ and $\Delta>0$ are certified and the ranges of both values of \eqref{eq:fifth} for $\lambda>0$ avoid $[-100,100]$. Otherwise bisect at the rational midpoint, alternating the $\sigma$ and $\eta$ coordinates starting with $\sigma$. The certified cover has $5{,}948$ leaves with maximum depth $16$. Taking the hull over all leaves gives
+\[
+\begin{array}{c|c}
+ \xi & \text{enclosure of }\der{5}(0)\text{ when }\lambda>0\\ \hline
+ -\sqrt\Delta & [-623.024248,-100.032395]\\
+ +\sqrt\Delta & [-1407.267136,-100.025853]
+\end{array}
+\]
+and $\Delta\ge188.789059$ throughout. Time reversal changes the sign of $\der{5}$. The companion certificate records every binary subdivision path and the two enclosures on its leaf. The paths form a prefix-free set and $\sum_{\rm leaves}2^{-\mathrm{depth}}=1$, certifying complete coverage of the initial rectangle. The replay program also recomputes both enclosures on every leaf.
+\end{proof}
+
+\begin{figure}[tb]
+ \centering
+ \includegraphics[width=.94\linewidth]{shape-certificates.pdf}
+ \caption{Finite-order certificates on the scale-fixed shape disc. Here $X=a^2-b^2$ and $Y=2u\cdot v$ in the original coordinates. Lengths and labels were chosen so $X,Y\ge0$. The axes contain the rhombi and rectangles, their intersection is the square, and the arc $X^2+Y^2=1$ is collinear. The points correspond to Table~\ref{tab:witness}. The shaded image of \eqref{eq:box} has the fifth-order bound of Proposition~\ref{prop:box}.}\label{fig:shape}
+\end{figure}
+
+Figure~\ref{fig:shape} places the two kinds of finite-order information on the same shape disc. The four witnesses do not classify all equal-mass initial states with seven vanishing derivatives. The rectangular exclusion in \eqref{eq:box} leaves other oblique shapes open. The interval theorem covers these shapes by a different argument, since it uses an identity along a whole potential level.
+
+\subsection*{Computational materials}
+The companion repository contains the exact brackets, eliminant coefficients, rational norm specializations and dyadic covering paths. Its verification program replays the four sign changes and reconstructs the two polynomial resultants and all leaf bounds. The package also includes numerical trajectory checks and continuation of five complex level curves, including $\alpha=\sqrt2$. These numerical data check the formulae independently of the real-exponent proof in Sections~\ref{sec:continuation}--\ref{sec:rigidity}.

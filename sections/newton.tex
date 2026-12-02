@@ -1,0 +1,40 @@
+\section{A four-branch proof for the Newtonian potential}\label{sec:newton}
+
+For $\alpha=1$ the potential involves inverse lengths. Treating the lengths as signed algebraic quantities gives a shorter route to the contradiction. This proof uses the local Gram calculation \eqref{eq:gram} but does not require the continuation lemma.
+
+\begin{proposition}\label{prop:norm}
+Fix $\mu>0$ and the constants $F,\Omega$, and set $h^2=F/2-\Omega^2$. The product of the four values of $K$ defined below is a rational function $\mathcal N_4(b)$ with
+\begin{equation}\label{eq:norm}
+ \lim_{b\downarrow0} b^{96}\mathcal N_4(b)
+       =\frac{\mu^{80}}{2^{104}}>0 .
+\end{equation}
+If a physical level with these constants contained an orbit with varying $b$, the same rational function would vanish identically.
+\end{proposition}
+\begin{proof}
+Let $a^2=1-\mu b^2$, $m=cd$ and
+\[
+ W=\frac{F-1/(2a)-\mu^2/(2b)}{2\mu}.
+\]
+On the physical branch $W=1/c+1/d$. The identities $c^2+d^2=2S$ and $c+d=Wm$ give a sequence of quadratic equations,
+\begin{equation}\label{eq:tower}
+ W^2m^2-2m-2S=0,\qquad c^2-Wmc+m=0,\qquad d=Wm-c.
+\end{equation}
+At a generic $b$ there are two choices for $a$, two for $m$ over each $a$, and two orders of $c,d$ over each pair. The substitution $v\mapsto-v$ interchanges the last two choices. It changes the sign of the off-diagonal entry of $G$ and conjugates $V$ by $\operatorname{diag}(1,-1)$, leaving $D,E,K$ invariant. Therefore $K$ equals the symmetric rational expression $(K(c,d)+K(d,c))/2$. It depends on $c,d$ through $c+d$ and $cd$ and descends to the level of $a,m$. Take its product over both $m$ and then over both $a$. Symmetry at each quadratic step gives a rational function of $b$, the claimed $\mathcal N_4$. The eight ordered values have product $\mathcal N_4^2$.
+
+To compute its pole, let $b\downarrow0$ in \eqref{eq:tower}. On either $a$-branch, $a\to\pm1$ and $W\sim-\mu/(4b)$. The two values of $Wm$ solve $(Wm)^2-2(Wm)/W-2S=0$ and approach $\pm\sqrt2$. Hence $m=O(b)$ and exactly one of $c,d$ tends to zero. Taking it to be $c$, we have $1/c=W-1/d$, so $c/b\to-4/\mu$ and $\rho\to16/\mu^2$. The small-length calculation \eqref{eq:matrixpole}--\eqref{eq:Dcomplex} is algebraic on each of these branches. Substituting $B=\mu^2/2$ gives
+\[
+ b^6D\longrightarrow\mu^5/64,\qquad
+ E=O(b^{-11}),\qquad b^{24}K\longrightarrow\mu^{20}/2^{26}.
+\]
+The branch with $d$ small gives the same values by symmetry. Taking the fourfold product gives \eqref{eq:norm}.
+
+It remains to justify taking this product where a physical factor vanishes. The expansions show that the length denominators and the leading coefficients in the quadratic equations are nonzero as algebraic functions. The roots in each quadratic step are generically distinct. A nonzero algebraic function of $b$ has zeros and poles over only finitely many finite values of $b$. Indeed, after clearing denominators in its minimal polynomial, such a value must annul its constant or leading coefficient, respectively. Exclude this finite set for all relevant denominators and also the branch values. If the image of a physical orbit contained an interval of $b$-values, infinitely many would remain. At each of them all factors would be finite and at least one would be zero by Lemma~\ref{lem:necessary}. The rational function $\mathcal N_4$ would be identically zero, contradicting \eqref{eq:norm}.
+\end{proof}
+
+The exponent $80$ in \eqref{eq:norm} comes from both the mass metric and the small root $c/b$. The leading coefficient is positive at every fixed positive mass ratio, including equal masses. It tends to zero as $\mu\downarrow0$.
+
+For an independent arithmetic check, specialize $b=1/1000$, $F=7$ and $\Omega^2=9/16$. For each of $\mu=1/2,1,2$, multiplication by $K$ in the eight-dimensional rational algebra of \eqref{eq:tower} has two identical four-dimensional diagonal blocks. Their determinants are nonzero. The companion data record the exact rational determinants. A second check takes $\alpha=3$, for which $W=1/c^3+1/d^3$ satisfies
+\[
+ W^2m^6-2(S+m)(2S-m)^2=0 .
+\]
+Indeed $Wm^3=(c+d)(2S-m)$. At $\mu=2$, $b=20/201$, $a=\pm199/201$, $F=7$ and $\Omega^2=9/16$, the six-dimensional multiplication determinants for the two signs of $a$, in the order $-,+$, are $265$ and $876$ modulo $1009$. Their product is $70\bmod 1009$. These specializations check the branch and sign conventions in the general calculation.

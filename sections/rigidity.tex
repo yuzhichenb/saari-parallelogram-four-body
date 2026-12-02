@@ -1,0 +1,70 @@
+\section{The singular term and the real configurations}\label{sec:rigidity}
+
+\begin{lemma}\label{lem:pole}
+On the continued level of Lemma~\ref{lem:path}, after interchanging $c,d$ if necessary, let $\rho=c^2/b^2$. As $b\downarrow0$,
+\begin{align}
+ |\rho|&\longrightarrow (C/B)^{1/s},&
+ b^{2\alpha+4}|D|&\longrightarrow
+ D_*=\frac{\alpha^2 B^2}{\mu(C/B)^{1/s}}>0,\label{eq:Dstar}\\
+ b^{8\alpha+16}|K|&\longrightarrow D_*^4/4. \label{eq:Kstar}
+\end{align}
+\end{lemma}
+\begin{proof}
+We have $|Z(b)|\to\infty$. Outside any fixed neighbourhoods of $0$ and $1$ the two terms of $\Phi$ have uniformly bounded modulus on every sheet. Thus $x$ must eventually lie in one of two disjoint small discs centred at $0,1$. Continuity fixes which one, and shrinking the discs gives the limit. The change $v\mapsto-v$ interchanges $c,d$ and preserves the mechanical scalars. We take $x\to0$. Then $c^2\to0$, $d^2\to2$, and $a^2\to1$. In \eqref{eq:potential} the terms $z_a,z_d$ are bounded, while $z_b=b^{-\alpha}$ is positive and unbounded. Consequently
+\begin{equation}\label{eq:zratio}
+  z_c/z_b\longrightarrow -B/C,\qquad
+  |z_c/z_b|=|c^2/b^2|^{-s}.
+\end{equation}
+This gives the first limit in \eqref{eq:Dstar} with no assumption on the limiting argument of $\rho$.
+
+The Gram matrix and two rows accounting for the singular forces are
+\[
+ G_0=\lim G=\begin{pmatrix}1&1/2\\1/2&0\end{pmatrix},
+ \qquad e=(0,1),\qquad p=(1,-1).
+\]
+In \eqref{eq:gram} the contributions from $a,d$ and $f\Id$ vanish after multiplication by $b^{\alpha+2}$. Equation~\eqref{eq:zratio} gives, entry by entry,
+\begin{equation}\label{eq:matrixpole}
+ b^{\alpha+2}V=
+ -\alpha B M^{-1}\bigl(e^{\mathsf T}e-p^{\mathsf T}p/\rho\bigr)+o(1).
+\end{equation}
+Since $\rho$ stays in a compact annulus, the error remains $o(1)$ in the quadratic expression for $b^{2\alpha+4}D$. Both rows are null for the limiting bilinear form:
+$eG_0e^{\mathsf T}=pG_0p^{\mathsf T}=0$.
+The mixed term survives, since
+\[
+ eG_0p^{\mathsf T}=1/2,\qquad e M^{-1}p^{\mathsf T}=-1/\mu .
+\]
+In detail, if $X=e^{\mathsf T}e-p^{\mathsf T}p/\rho$, then
+$\tr(XG_0XM^{-1})=-2(eG_0p^{\mathsf T})(eM^{-1}p^{\mathsf T})/\rho$.
+It follows that
+\begin{equation}\label{eq:Dcomplex}
+ b^{2\alpha+4}D=\frac{\alpha^2B^2}{\mu\rho}+o(1).
+\end{equation}
+Taking moduli gives the claimed positive limit.
+
+For the Hessian term in \eqref{eq:hessian}, every $n_j$ is $O(b^{-\alpha-2})$, every $1/\ell_j^2$ is $O(b^{-2})$, every $z_j$ is $O(b^{-\alpha})$, and $G$ is bounded. Thus $E=O(b^{-3\alpha-8})$, whereas $|D|^2$ is of order $b^{-4\alpha-8}$. The strict inequality $\alpha>0$ gives $E/D^2\to0$. Divide \eqref{eq:K} as an expression for $K$ by $D^4$. The term involving $fD$ divided by $D^2$ vanishes as well, and the remaining $D^3/D^4$ tends to zero. The limit of $K/D^4$ is $1/4$, giving \eqref{eq:Kstar}.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+A nonconstant $b$ would give $K=0$ on the branch of Lemma~\ref{lem:path}, contrary to \eqref{eq:Kstar}. Constancy of $b$ fixes $x$ by strict convexity in \eqref{eq:level}, and all mutual distances are fixed. The positive length $a$ lets us choose a continuous argument $\chi$ of $u$ on the time interval. In a frame following $u$, the component of $v$ along $u$ and the absolute value of its other component are constant. The latter is either identically zero or has fixed sign. Hence $P=\dot\chi JQ$, also in the collinear case. Conservation of $\ip{JQ}{P}=\dot\chi$ gives a uniform rotation. Equation~\eqref{eq:lj} proves the assertion with $I$ alone whenever $\alpha\ne2$.
+
+For a noncollinear rotation, the equations require $g$ to be parallel to $Q$, equivalently $U$ to be stationary on $R=1$. At fixed $a,b$ write $\phi$ for the angle between $u,v$. Then
+\[
+ x=\tfrac12-(ab/S)\cos\phi,\qquad \frac{\partial x}{\partial\phi}
+      =(ab/S)\sin\phi\ne0 .
+\]
+The strictly convex symmetric function $\Phi_s$ has its only stationary point at $1/2$. The diagonals must therefore be perpendicular. On this rhombus write $y=b^2$. The remaining one-variable potential is
+\begin{equation}\label{eq:rhombus}
+ A(1-\mu y)^{-s}+By^{-s}+2C(1+(1-\mu)y)^{-s},
+       \qquad 0<y<1/\mu .
+\end{equation}
+The first two terms have strictly positive second derivatives and the third is convex. The sum diverges at both endpoints, so it has precisely one critical point. At that point stationarity in the scale-fixed variables and homogeneity give $g=-fQ$. Taking $\omega^2=f/2$ produces the rotation. If $\mu=1$ symmetry gives $a=b$, recovering the square.
+
+Finally, take $\alpha=2$, $a=b=(1+\mu)^{-1/2}$, $u=(a,0)$ and $v=(0,a)$. Set both velocities along their respective axes, with signed radial components
+\[
+ \dot a=-\mu a k,\qquad \dot b=a k,\qquad
+ k=\sqrt{\frac{U}{(\mu^2+\mu)a^2}}>0.
+\]
+Then $I'(0)=0$ and $T(0)=U(0)$. Energy conservation and \eqref{eq:lj} give $I''=4H=0$ throughout the local collision-free solution, so $I=2$. The mutual distance $r_{13}=2a$ has initial derivative $-2\mu a k\ne0$. As a check, for $\mu=2$ this derivative is $-\sqrt{42}$.
+\end{proof}
+
+For a planar four-body configuration without the symmetry \eqref{eq:four}, removing translation, rotation and scale leaves four shape variables. A regular level of the potential then has dimension three. Specifying the magnitude of a tangent velocity leaves a two-dimensional family of directions. The single signed coefficient $h$ in \eqref{eq:velocity} is specific to the two-dimensional shape space used here.

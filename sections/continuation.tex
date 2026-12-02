@@ -1,0 +1,60 @@
+\section{Continuation of the potential level}\label{sec:continuation}
+
+Put $s=\alpha/2$ and $x=c^2/(2S)$. Since $c^2+d^2=2S$, a physical collision-free configuration has $0<x<1$. On a level $U=F$ the single equation relating $b$ and $x$ is
+\begin{align}
+ \Phi_s(x)&=x^{-s}+(1-x)^{-s}=Z(b),\label{eq:level}\\
+ Z(b)&=\frac{(2S)^s}{C}
+       \left(F-A(1-\mu b^2)^{-s}-B b^{-2s}\right).\notag
+\end{align}
+On the physical interval,
+\[
+ \Phi_s''(x)=s(s+1)\bigl(x^{-s-2}+(1-x)^{-s-2}\bigr)>0.
+\]
+If $b$ is constant, \eqref{eq:level} has at most two possible real values of $x$. Continuity then fixes $x$, and hence all six distances. We now show that $b$ cannot vary on the interval.
+
+For irrational $s$, repeated circuits about $x=0$ give infinitely many determinations of $x^{-s}$. To track these determinations write
+\[
+ \mathcal R=\{(x,L_0,L_1)\in\C^3: e^{L_0}=x,\ e^{L_1}=1-x\},
+ \qquad \Phi=e^{-sL_0}+e^{-sL_1}.
+\]
+The coordinate $x$ is local on $\mathcal R$. A critical value means the image of any point of $\mathcal R$ where $\mathrm d\Phi/\mathrm dx$ vanishes.
+
+\begin{lemma}[Continuation of the inverse]\label{lem:inverse}
+Let $s>0$ be real. A regular local inverse of $\Phi$ at $\gamma(0)$ continues along any piecewise $C^1$ path $\gamma\colon[0,1]\to\C$ of finite length whose image avoids zero and all critical values of $\Phi$.
+\end{lemma}
+\begin{proof}
+Using $e^{L_0}=x$ and $e^{L_1}=1-x$ gives the sheet-independent estimate
+\begin{equation}\label{eq:derivative}
+ \Phi'(x)=s\bigl(-e^{-(s+1)L_0}+e^{-(s+1)L_1}\bigr),\qquad
+ |\Phi'(x)|\ge s\left||x|^{-s-1}-|1-x|^{-s-1}\right|.
+\end{equation}
+Thus every critical point lies on $\Rea x=1/2$, and every critical value has modulus at most $2^{s+1}$. There are at most countably many such values. Indeed, the zero set of the derivative is discrete on each component, since \eqref{eq:derivative} is positive away from the bisector, and the surface is second countable.
+
+Lift the path by the given inverse as far as possible. The compact image of $\gamma$ lies in an annulus $0<k_0\le|\gamma|\le k_1<\infty$. On every sheet $|e^{-sL_0}|=|x|^{-s}$ and $|e^{-sL_1}|=|1-x|^{-s}$. As $x$ approaches $0$ or $1$, one term in $\Phi$ becomes unbounded and the other stays bounded. As $|x|\to\infty$, both tend to zero. Consequently the projection of the lift lies in some compact set $B_0\subset\C\setminus\{0,1\}$ depending only on the annulus and $s$.
+
+It remains possible in principle to wind repeatedly over this compact set. On $\Rea x\le0$ we have
+\begin{equation}\label{eq:halfplanes}
+ |1-x|^2-|x|^2=1-2\Rea x\ge1 .
+\end{equation}
+On $\Rea x\ge1$ the difference in the opposite order is at least one. By compactness, the right side of \eqref{eq:derivative} has a positive lower bound $\delta$ on the portions of $B_0$ in those two closed half-planes, when nonempty. The chain rule bounds the total length of the projected lift in each of them by $\operatorname{length}(\gamma)/\delta$. This estimate allows any number of visits to either half-plane.
+
+To turn it into a bound on the logarithms, set $\psi(\theta)=4\max(0,-\cos\theta)^2$ and $H_0(\theta)=\int_0^\theta\psi(t)\dd t$. The integral of $\psi$ over one period is $2\pi$, so $H_0(\theta)-\theta$ is bounded. Along the lift put $\theta=\Ima L_0$. The variation of $H_0(\theta)$ accumulates only where $\Rea x<0$, and there
+\[
+ |\mathrm d H_0(\theta)|\le4|\mathrm d\theta|
+   \le 4|\mathrm dx|/\min_{B_0}|x|.
+\]
+The length estimate bounds this variation and hence $\Ima L_0$. Applying the same argument to $1-x$ uses precisely the region $\Rea x>1$ and bounds $\Ima L_1$. Both real parts are already bounded by the bounds on $|x|,|1-x|$.
+
+The lift therefore stays in a compact subset of $\mathcal R$, which is closed in $\C^3$. At a possible terminal parameter $t_*$ a sequence along the lift has a limit on the surface. Its image is $\gamma(t_*)$, a regular value by hypothesis. Choose a local inverse at this limit. The tail of the target path lies in its domain, and some point of the lifted sequence lies in its inverse chart. Uniqueness of local path lifting makes the two lifts agree from that point onward, extending the original lift to $t_*$. An interior terminal parameter is impossible, and this argument also reaches the endpoint $1$.
+\end{proof}
+
+\begin{lemma}\label{lem:path}
+If $b$ varies on a real orbit with $I,U$ constant, there is a continuation of its physical level-curve germ to the segment $0<b\le b_1$ for some $b_1>0$. On this continuation $K=0$.
+\end{lemma}
+\begin{proof}
+Work in the convex strip $\mathcal B=\{b:0<\Rea b<1/\sqrt{\mu}\}$. The zeros of $b^2$ and $1-\mu b^2$ lie outside the strip or on its boundary. For $0<\mu<1$, the zeros of $S=1+(1-\mu)b^2$ are $\pm i/\sqrt{1-\mu}$. For $\mu=1$ we have $S=1$. For $\mu>1$ the zeros are $\pm1/\sqrt{\mu-1}$, and the positive one exceeds $1/\sqrt\mu$. Thus analytic logarithms of all three factors exist throughout $\mathcal B$. Choose their determinations real on its positive real segment. Then $Z$ is single-valued and holomorphic, and $Z(b)\to-\infty$ as $b\downarrow0$, so it is nonconstant.
+
+The preimage under $Z$ of zero and of the critical values of $\Phi$ is countable. A nonconstant $b(t)$ has an open subinterval on which $\dot b\ne0$. Its image contains an interval, so one can choose a value $b_0$ outside the exceptional set. At that point the positive physical lengths determine a local inverse of $\Phi$. Nearby, the analytic germ agrees with the physical curve by inverse uniqueness. Equation~\eqref{eq:K} vanishes on a real interval of that germ, and hence vanishes identically there.
+
+Choose $b_1$ so small that $|Z(b)|>2^{s+1}$ throughout $(0,b_1]$. Join $b_0$ to $b_1$ by two straight segments in $\mathcal B$ avoiding the exceptional set. One may choose the intermediate point outside the countable union of lines through an endpoint and an exceptional point. Its image path under $Z$ has finite length. Lemma~\ref{lem:inverse} continues the germ along this path and subsequently along every $[\varepsilon,b_1]$, $0<\varepsilon<b_1$. Uniqueness makes these continuations compatible. The two logarithms specify $z_c$ and $z_d$ by multiplication by $(2S)^{-s}$, and every expression in \eqref{eq:K}, \eqref{eq:gram} and \eqref{eq:hessian} continues holomorphically. The identity $K=0$ persists. This continuation concerns mutual-distance variables. It entails no approach to a collision by the real orbit.
+\end{proof}

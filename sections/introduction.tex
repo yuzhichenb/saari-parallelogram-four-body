@@ -1,0 +1,25 @@
+\section{The rigidity question}\label{sec:intro}
+
+The polar moment of inertia measures the mass-weighted sum of the squared distances from the centre of mass. A rotation preserves it. Saari asked whether the Newtonian equations allow the bodies to change shape while this sum stays constant \cite{saari}. Even a parallelogram has two ways to change shape at fixed inertia. One diagonal can shorten as the other lengthens, and the angle between them can vary independently. We consider both motions.
+
+Use units in which the coupling constant and the first mass are one. In centre-of-mass coordinates write
+\begin{equation}\label{eq:four}
+ (q_1,q_2,q_3,q_4)=(u,v,-u,-v),\qquad (m_1,m_2,m_3,m_4)=(1,\mu,1,\mu),
+ \quad \mu>0 ,
+\end{equation}
+where $u,v\in\R^2$. Write $I=\sum_i m_i|q_i|^2$ and $U=\sum_{i<j}m_im_j|q_i-q_j|^{-\alpha}$, with potential energy $-U$. Solutions are classical on a nonempty connected open time interval with positive mutual distances.
+
+\begin{theorem}\label{thm:main}
+Let $\mu>0$ and $\alpha>0$. A solution in \eqref{eq:four} for which $I$ and $U$ are constant is a relative equilibrium. Thus $q_i(t)=\Rot(\omega(t-t_0))q_i(t_0)$ for a common constant $\omega$ and any reference time $t_0$.
+If $\alpha\ne2$, constancy of $I$ alone suffices. For $\alpha=2$ and every $\mu>0$ there exists a local solution with $I$ constant and a nonzero derivative of a mutual distance. For each $\mu$ and $\alpha$ the noncollinear relative equilibrium is a rhombus whose diagonal ratio is uniquely determined up to the labelling of equal masses.
+\end{theorem}
+
+The exponent refers to the potential. Newtonian gravity corresponds to $\alpha=1$, and $\alpha=2$ gives a force of magnitude proportional to $r^{-3}$. The exception at this latter exponent is familiar from the Lagrange--Jacobi identity and the counterexamples of Roberts \cite{roberts}. We give initial data within every opposite-mass class. The theorem allows an instantaneously collinear configuration. Imposing opposite-pair symmetry on positions and velocities at one time suffices. Central inversion combined with interchanging the members of each mass pair fixes these initial data and commutes with the force law. Uniqueness preserves the symmetry.
+
+For Newtonian three bodies, McCord proved the equal-mass planar case \cite{mccord}, and Moeckel treated positive masses in arbitrary ambient dimension $d\ge2$ \cite{moeckel}. Diacu, P\'erez-Chavela and Santoprete studied trajectories that remain collinear \cite{diacu}. The homographic conjecture uses the scale-invariant quantity $I^{\alpha/2}U$, allowing the scale to vary. For three bodies, Fujiwara, Fukuda, Ozaki and Taniguchi derived a necessary condition on a level curve of that quantity and used distance variables to prove the Newtonian and inverse-square cases \cite{fujiwara}. Here the scale is fixed, and the level curve belongs to a four-body shape space.
+
+The parallelogram symmetry itself permits substantial changes of shape. Chen constructed collision-free periodic Newtonian solutions in the equal-mass subspace whose shapes pass from square to collinear \cite{chen}. Jackman and Mel\'endez \cite{jackman}, and subsequently Mel\'endez and Alvarez-Ram\'irez \cite{billiard}, studied the reduced dynamics at the inverse-square potential. In a different setting, Zhou used complex distances for a test particle moving among prescribed rotating Newtonian centres \cite{zhou}. In \eqref{eq:four} the four masses are positive and exert forces on each other.
+
+The proof uses two features of this shape space. First, at a regular point, fixing inertia, potential, energy and angular momentum leaves only the sign of the shape velocity. Differentiating the potential once more gives a scalar condition $K=0$. Second, the constant-potential equation can be continued to a branch where two complex squared lengths vanish at comparable rates. On that branch $K$ has a nonzero leading term. Section~\ref{sec:continuation} treats the infinitely many possible determinations of an irrational power. Section~\ref{sec:newton} gives an algebraic route for the Newtonian exponent.
+
+An interval hypothesis has consequences that a finite list of instantaneous identities can miss. Sections~\ref{sec:jets} and~\ref{sec:oblique} give equal-mass Newtonian examples on both sides of this distinction. Four changing shapes have seventh-order contact with a constant value of $I$. On a specified closed set of oblique shapes, vanishing through order four already gives a uniform lower bound on $|\der{5}|$. These two finite-order statements use exact algebra and outward-rounded rational enclosures.

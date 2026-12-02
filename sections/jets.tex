@@ -1,0 +1,95 @@
+\section{Seventh-order contact at one time}\label{sec:jets}
+
+In this and the following section, $I^{(j)}$ denotes an ordinary time derivative. We normalize $I(0)=2$ and use the same mass and coupling units as in \eqref{eq:four}. All the examples below are actual local solutions with specified initial positions and velocities.
+
+\subsection{A fourth-order test on a smaller class}
+At an equal-mass rhombus take $u=(a,0)$ and $v=(0,b)$, with $a=\cos\theta$, $b=\sin\theta$. For the moment allow any $\alpha>0$. Suppose $I'=I''=0$ at this instant and the two diagonals have the same angular velocity. The radial part of the velocity is then $(\dot a,\dot b)=w(-b,a)$. The angular shape potential on the rhombus is
+\[
+ F_r(\theta)=4+(2\cos\theta)^{-\alpha}+(2\sin\theta)^{-\alpha}.
+\]
+Writing $\phi$ for the angle of the diagonals, the full scale-normalized potential is even in $\cos\phi$. At the instant in question $\phi=\pi/2$, $\dot\phi=0$, and $\dot R=\ddot R=0$. The radial force components $f_a,f_b$ obey $2(af_b-bf_a)=F_r'$. Equal angular velocities cancel the centrifugal contribution to $\ddot\theta$, giving $\ddot\theta=F_r'/2$. Two time derivatives of $U$ and \eqref{eq:lj} therefore give
+\begin{equation}\label{eq:restricted}
+ \der{4}=2(2-\alpha)\left(F_r''w^2+\tfrac12(F_r')^2\right).
+\end{equation}
+For $X=(2a)^{-\alpha}$ and $Y=(2b)^{-\alpha}$ one has
+\[
+ F_r'=\alpha(Xb/a-Ya/b),\quad
+ F_r''=\alpha\bigl[X(1+(\alpha+1)b^2/a^2)+Y(1+(\alpha+1)a^2/b^2)\bigr]>0.
+\]
+In this class, if $\alpha\ne2$, $\der{4}=0$ forces $w=0$ and $a=b$. The virial condition then gives precisely the rigidly rotating square. Allowing the two angular velocities to differ changes this conclusion even at order seven.
+
+\begin{theorem}\label{thm:jets}
+In the equal-mass Newtonian problem there exist four nonrigid initial states with $\der{1}(0)=\cdots=\der{7}(0)=0$ and $\der{8}(0)\ne0$. Two have a rhombus as initial configuration and two have a rectangle. Each has nonzero initial shape velocity.
+\end{theorem}
+
+\subsection{Reversible initial data}
+For a rhombus keep the orthogonal vectors $u,v$. For a rectangle, use the orthogonal change of reduced coordinates
+\[
+ U_1=(u+v)/\sqrt2,\qquad V_1=(v-u)/\sqrt2 .
+\]
+It preserves the kinetic energy at $\mu=1$. The equal diagonal lengths $|u|=|v|$ of a rectangle are equivalent to $U_1\cdot V_1=0$. In the rest of this section $a,b,c,d$ denote the four lengths in the chosen frame. The potential in these coordinates is $\kappa U_0$, where
+\[
+ U_0=A_0/a+A_0/b+B_0/c+B_0/d,\qquad
+ (A_0,B_0,\kappa)=
+ \begin{cases}(1/2,2,1)&\text{rhombus frame},\\
+              (1,1/2,\sqrt 2)&\text{rectangle frame}.\end{cases}
+\]
+At the initial time set the two vectors to $(a,0),(0,b)$ with $a^2+b^2=1$ and $a>b>0$. Set the two radial velocities to zero, retaining independent angular velocities $\omega_a,\omega_b$. Reflection in the first axis followed by changing the sign of the second vector fixes the configuration and negates both velocities. This operation preserves the equations in either frame. In the original labels it includes the permutation $(2\,4)$ for a rhombus and $(1\,2)(3\,4)$ for a rectangle. Uniqueness and time reversal therefore give $I(-t)=I(t)$ locally. Every odd derivative vanishes.
+
+Set $\Omega=a^2\omega_a+b^2\omega_b$, $k=ab(\omega_b-\omega_a)$, and take the chart $\Omega>0$ with $z=k/\Omega$. With $\sigma=\tan(\theta/2)$ and $\theta=\arctan(b/a)$, put
+\[
+ a=\frac{1-\sigma^2}{1+\sigma^2},\quad b=\frac{2\sigma}{1+\sigma^2},\quad
+ V_0=\tfrac12[A_0(1/a+1/b)+2B_0],\quad
+ f_0=A_0(b/a^2-a/b^2).
+\]
+Here $\der{2}=0$ gives $\Omega^2+k^2=\kappa V_0$. At this instant,
+$\dot\phi=k/(ab)$ and
+\[
+ \ddot\theta=\kappa f_0/2+2\Omega k+(a^2-b^2)k^2/(ab).
+\]
+The derivatives of $RU_0$ in the $\theta$ and $\phi\phi$ directions are $f_0$ and $6B_0a^2b^2$, respectively. As $\dot\theta=\dot R=\ddot R=0$, we obtain $\ddot U/\kappa=f_0\ddot\theta+6B_0k^2$. The fourth-order condition $\der{4}=2\ddot U=0$ becomes
+\begin{equation}\label{eq:quad}
+ P(\sigma,z)=\tfrac12 f_0^2(1+z^2)+
+ V_0\left[2f_0z+
+       \left(f_0\frac{a^2-b^2}{ab}+6B_0\right)z^2\right]=0 .
+\end{equation}
+
+Already at the rational rhombus $\sigma=1/7$, this reduces up to a nonzero factor to
+\[
+ 1664147016z^2+18458185200z-8737373125=0.
+\]
+The sixth derivative lies between $128.148450$ and $128.148451$ at the positive root. At the negative root it lies between $16871.323942$ and $16871.323943$. To make the sixth derivative vanish as well, we vary $\sigma$.
+
+\subsection{A recurrence and four rational certificates}
+In the time variable $\tau=\Omega t$, the two initial velocities are $(0,a-bz),(-b-az,0)$. The equation for the pair of vectors is $Q_{\tau\tau}=(1+z^2)\nabla U_0/(2V_0)$. Write ordinary Taylor coefficients, without factorials, as $S(\tau)=\sum S_n\tau^n$. For the squared length of any pair vector $S$ define $B_p=S^p$. Equating coefficients in $S B_p'=pS'B_p$ gives for $n\ge1$
+\begin{equation}\label{eq:recurrence}
+ (B_p)_n=\frac{1}{nS_0}\sum_{j=1}^n
+             \bigl((p+1)j-n\bigr)S_j(B_p)_{n-j}.
+\end{equation}
+The choices $p=-3/2,-1/2$ generate the accelerations and the potential. In computing $Q_{n+2}$ from the acceleration, divide its coefficient of degree $n$ by $(n+1)(n+2)$. For a check independent of the virial reduction, the derivative in physical time can then be recovered from
+\begin{equation}\label{eq:recoverjet}
+ \der{n}(0)=2\,n!\,\Omega^n\sum_{j=0}^n Q_j\cdot Q_{n-j}.
+\end{equation}
+
+\begin{proof}[Proof of Theorem~\ref{thm:jets}]
+Let $Q_4(\sigma,z)$ denote the coefficient of $\tau^4$ in $U_0$. It vanishes precisely when $\der{6}=2U^{(4)}=0$. Over $\Q(\sigma)$, $Q_4$ has degree at most four in $z$. The initial positions have degree zero and the velocities degree at most one. Multiplying series, forming $S^p$ using \eqref{eq:recurrence}, and multiplying the acceleration coefficient by $1+z^2$ before updating $Q_{n+2}$ preserve the bound $\deg_z Q_n\le n$. Since $a,b,c,d$ at time zero are $a,b,1,1$, the required initial coefficients are rational in $\sigma$. Thus five rational evaluations recover the polynomial $Q_4$.
+
+After clearing denominators, $P$ and $Q_4$ have respective bidegrees $(16,2)$ and $(28,4)$ in $(\sigma,z)$. For either frame the resultant in $z$ has degree $114$ and contains a degree-$48$ factor with two roots in $0<\sigma<\sqrt2-1$. These calculations locate the four brackets in Table~\ref{tab:witness}. Existence can be checked directly in each bracket as follows.
+
+\begin{table}[tb]
+\centering\small
+\caption{Seventh-order witnesses. The exact shape bracket is $[j,j+1]\,10^{-18}$. The sign selects the quadratic root $(-P_1\pm\sqrt{P_1^2-4P_2P_0})/(2P_2)$ with $P_i$ the coefficients in \eqref{eq:quad}. The last column gives integer outer bounds for the eighth derivative.}\label{tab:witness}
+\begin{tabular}{@{}lcrrl@{}}
+\toprule
+Frame & Sign & $j$ & $z$ (approx.) & $\der{8}(0)$\\
+\midrule
+Rhombus   & $-$ & 134651711522141974 & $0.467520$  & $(69965,69966)$\\
+Rhombus   & $+$ & 106823192473111644 & $-1.695357$ & $(-339230,-339229)$\\
+Rectangle & $-$ & 240409964213530342 & $0.454951$  & $(3415,3416)$\\
+Rectangle & $+$ & 169983489108914933 & $-4.558988$ & $(-344953,-344952)$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+On each entire bracket, outward-rounded rational interval arithmetic verifies a positive discriminant, a nonzero quadratic leading coefficient and $k\ne0$. The selected root $z(\sigma)$ is continuous. Evaluating \eqref{eq:recoverjet} at the left and right endpoints gives strict negative and positive enclosures for $\der{6}$ in every row. The intermediate value theorem supplies an exact zero. Throughout the same bracket, the enclosure for $\der{8}$ lies inside the indicated interval. The virial identity, the quadratic equation and reversibility account for all the other derivatives up to order seven. Finally $k\ne0$ gives a change of shape already at first order, since $\dot\phi=k/(ab)$ in this frame.
+\end{proof}
